@@ -5,6 +5,28 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
+**English** · [Español](#español)
+
+## English
+
+Website for **Optinet Óptica**, an optician in Las Parejas (Santa Fe, Argentina). It works as a digital shop window: it presents the business, shows products and services, and takes every inquiry to WhatsApp with a ready-made message.
+
+It is not an online store: no cart, payments, users or backend. It is a fast, static site that is easy to maintain.
+
+**Main features**
+- Single page with sections and navigation that highlights the visible section.
+- Filterable catalog (16 demo products in 5 categories) without page reloads.
+- WhatsApp inquiries with context: each button builds a different message for the product, service or general question.
+- Full contact section with embedded Google Maps, adaptive header and smooth scroll animations.
+
+**Tech stack:** Next.js 16 (App Router), React 19, TypeScript (strict), Tailwind CSS 4, Motion, Lucide.
+
+> The complete documentation (setup, architecture and details) is in Spanish below.
+
+---
+
+## Español
+
 Sitio web de **Optinet Óptica**, una óptica de Las Parejas (Santa Fe, Argentina). Funciona como una
 vidriera digital: presenta el negocio, muestra productos y servicios y lleva cada consulta a WhatsApp
 con un mensaje ya preparado.
